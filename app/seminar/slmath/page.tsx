@@ -97,13 +97,37 @@ const remainingSchedule = [
     label: "Friday, November 27",
     noSeminar: "SLMath is closed for Thanksgiving (November 26–27).",
   },
-  { date: "2026-12-04", label: "Friday, December 4" },
+  {
+    date: "2026-12-04",
+    label: "Friday, December 4",
+    speaker: "Swapnil Garg",
+  },
+  {
+    date: "2026-12-09",
+    label: "Wednesday, December 9",
+    speaker: <a href="https://commack.math.stonybrook.edu/~shuogao/">Shuo (Spencer) Gao</a>,
+    title: "Total Cohomology of Hilbert schemes of Orbisurfaces",
+    abstract: (
+      <>
+        We will give a quick overview of Nakajima&apos;s Fock space description
+        of the total cohomology of Hilbert schemes of ordinary surfaces. We
+        will then introduce the distinct behaviour of the total cohomology
+        for different local inertia, and how each naive unifying guess failed.
+        Finally, we provide a Hall-algebraic framework which partially answers
+        a question raised by Gusein-Zade and his collaborators in 2010.
+      </>
+    ),
+  },
   {
     date: "2026-12-11",
     label: "Friday, December 11",
     speaker: <a href="https://jacoberl.github.io/">Jacob Erlikhman</a>,
   },
-  { date: "2026-12-18", label: "Friday, December 18" },
+  {
+    date: "2026-12-18",
+    label: "Friday, December 18",
+    speaker: <a href="https://ruoxilrx.github.io/">Ruoxi Li</a>,
+  },
 ];
 
 export const metadata: Metadata = {
