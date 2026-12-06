@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import katex from "katex";
 
 const remainingSchedule = [
   {
@@ -101,6 +102,30 @@ const remainingSchedule = [
     date: "2026-12-04",
     label: "Friday, December 4",
     speaker: "Swapnil Garg",
+    title: "Root stacks via 3d mirror symmetry, and categorical representation theory for SODs",
+    abstract: (
+      <>
+        Using window theory, Bodzenta–Donovan showed that for the derived
+        category of a root stack{" "}
+        <span dangerouslySetInnerHTML={{
+          __html: katex.renderToString(String.raw`\sqrt[n]{X/D}`, { output: "mathml" }),
+        }} />,
+        the standard semiorthogonal decomposition (into copies of Coh(X) and
+        Coh(D)) is 2n-periodic under mutation. Using categorical representation
+        theoretic results of Ben-Zvi–Francis–Nadler and Ben-Zvi–Nadler–Preygel
+        applied to SODs, we give a new proof of SOD existence+periodicity. In
+        particular, we can reframe the root stack construction as an endofunctor
+        on the 2-category 2Perf(A<sup>1</sup>/G<sub>m</sub>). We generalize this
+        endofunctor to one on 2Coh<sub>L</sub>(A<sup>1</sup>/G<sub>m</sub>) and
+        interpret it as a pullback (with respect to a map from A<sup>1</sup>/G<sub>m</sub>{" "}
+        to itself) on the B-side of the 3d mirror symmetry equivalence of
+        Gammage–Hilburn–Mazel-Gee. We also show that the pullback is equivalent
+        to a pushforward of perverse schobers on the A-side, giving another
+        explanation of periodicity (of the above SOD) via a simple decomposition
+        of an A-side Lagrangian skeleton. Based on joint work with Ruoxi Li and
+        Yuji Okitani.
+      </>
+    ),
   },
   {
     date: "2026-12-09",
@@ -122,6 +147,30 @@ const remainingSchedule = [
     date: "2026-12-11",
     label: "Friday, December 11",
     speaker: <a href="https://jacoberl.github.io/">Jacob Erlikhman</a>,
+    title: "Kashiwara's Lemma for Potent D-modules",
+    abstract: (
+      <>
+        On stacks there is a richer version of D-modules, dubbed &quot;potent
+        D-modules&quot; in the 2025 ICM address of Ben-Zvi-Nadler, which
+        decompletes at equivariant parameters, analogous to how equivariant
+        K-theory decompletes equivariant cohomology. In this talk, I will
+        explain what potent D-modules are and show that potent D-modules on
+        a broad class of geometric stacks satisfy Kashiwara&apos;s lemma: If{" "}
+        <i>Z</i> is a closed substack of a nice geometric stack <i>X</i>, then
+        the inclusion <i>i</i>: <i>Z</i> → <i>X</i> induces a fully faithful
+        functor{" "}
+        <span dangerouslySetInnerHTML={{
+          __html: katex.renderToString(
+            String.raw`\mathcal{D}^{\text{pot}}(Z) \to \mathcal{D}^{\text{pot}}(X)`,
+            { output: "mathml" },
+          ),
+        }} />,
+        whose essential image is the subcategory of potent D-modules on <i>X</i>{" "}
+        supported on <i>Z</i>. If time permits, I will discuss a six-functor
+        formalism for potent D-modules and applications to representation
+        theory. This talk is based on joint work with Kendric Schefers.
+      </>
+    ),
   },
   {
     date: "2026-12-18",
